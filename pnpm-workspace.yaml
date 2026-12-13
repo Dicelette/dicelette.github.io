@@ -1,3 +1,5 @@
 allowBuilds:
   core-js: true
   esbuild: true
+minimumReleaseAgeExclude:
+  - '@dice-roller/rpg-dice-roller@6.0.0-rc.0'
