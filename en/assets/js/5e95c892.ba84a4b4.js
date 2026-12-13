@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkdicelette_docs||=[]).push([[9647],{4757(e,s,r){r.r(s),r.d(s,{default:()=>i});r(2503);var c=r(13526),t=r(53840),a=r(20883),u=r(83433),d=r(67053),l=r(40159);function i(e){return(0,l.jsx)(a.e3,{className:(0,c.A)(t.G.wrapper.docsPages),children:(0,l.jsx)(d.A,{children:(0,u.v)(e.route.routes)})})}}}]);
