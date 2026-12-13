@@ -10,8 +10,8 @@
 
 
 <link rel="search" type="application/opensearchdescription+xml" title="Dicelette" href="/en/opensearch.xml"><link rel="stylesheet" href="/en/assets/css/styles.b32caa08.css">
-<script src="/en/assets/js/runtime~main.afb6e21f.js" defer="defer"></script>
-<script src="/en/assets/js/main.e385af8e.js" defer="defer"></script>
+<script src="/en/assets/js/runtime~main.058d7bdf.js" defer="defer"></script>
+<script src="/en/assets/js/main.2fc0dc17.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -23,7 +23,7 @@
 <li class=""><code>comments</code> : Optional comments that will overwrite any comments written in the <code>dice</code> value.</li>
 <li class=""><code>critical_success</code>: Overwrite the critical success value. Need to be written with the sign (<code>&gt;=,&lt;=, ==</code>, etc.). Will overwrite if the critical success is defined with <a class="" href="/en/docs/introduction/expression#cs-cf">the associated syntax</a>.</li>
 <li class=""><code>critical_failure</code>: Same as above, but for failure.</li>
-<li class=""><code>?hidden</code>: Optional boolean to indicate if the roll should be hidden (cf. <a class="" href="/en/docs/config/threads#hidden-dice">hidden roll</a>).</li>
+<li class=""><code>?hidden</code>: Optional boolean to indicate if the roll should be hidden (cf. <a class="" href="/en/docs/config/threads#hidden-rolls">hidden roll</a>).</li>
 </ul></div></div>
 <p>To understand all the dice notations that can be used with the bot (direct, indirect, semi-direct notation), see <a class="" href="/en/docs/usage/message">this page</a>.</p>
 <p><img decoding="async" loading="lazy" alt="Roll" src="/en/assets/images/slash-commands-ecebd48fa903f7f68b540e5b260b96b6.gif" width="1369" height="488" class="img_zrVe"></p>
@@ -36,6 +36,7 @@
 <p><img decoding="async" loading="lazy" alt="Scene" src="/en/assets/images/scene-ddd51624fefa6a070d1834384032231d.gif" width="1595" height="517" class="img_zrVe"></p>
 <h2 class="anchor anchorTargetStickyNavbar_Zd1p" id="karma">Karma<a href="#karma" class="hash-link" aria-label="Direct link to Karma" title="Direct link to Karma" translate="no">​</a></h2>
 <p>The bot will automatically count successful and failed rolls on the server by user. <mark>This only works for dice rolled with the bot with a comparison</mark>, indicating <code>Failure</code> or <code>Success</code> in the message. Critical are also counted.</p>
+<p>Karma can also be browsed, with more details, on the <a class="" href="/en/docs/config/karma">dashboard</a>.</p>
 <p>This command allows you to obtain:</p>
 <ul>
 <li class="">A leaderboard of the most (or least!) lucky players on the server,</li>
@@ -56,7 +57,7 @@ Resets the ranking.</p><p>Options are reserved for administrators :</p><ul>
 <li class=""><code>@user</code>: Optional, allows you to reset the statistics of a specific user.</li>
 <li class=""><code>everyone</code>: Optional, if specified, resets the statistics for all users on the server.</li>
 </ul></div></div>
-<div class="theme-admonition theme-admonition-warning admonition_xJq3 alert alert--warning"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><span></span></span>Attention</div><div class="admonitionContent_Knsx"><p>Obviously, the karma only works for dice rolled with the bot, and does not work with custom crits that do not match the standard texts <code>Failure</code>, <code>Success</code>, etc.</p></div></div>
+<div class="theme-admonition theme-admonition-warning admonition_xJq3 alert alert--warning"><div class="admonitionHeading_Gvgb"><span class="admonitionIcon_Rf37"><span></span></span>Attention</div><div class="admonitionContent_Knsx"><p>Karma only works for dice rolled with the bot. Custom criticals aren&#x27;t counted as criticals, but <a class="" href="/en/docs/config/display#verdict">custom verdict words</a> are recognized.</p></div></div>
 <h2 class="anchor anchorTargetStickyNavbar_Zd1p" id="choose">Choose<a href="#choose" class="hash-link" aria-label="Direct link to Choose" title="Direct link to Choose" translate="no">​</a></h2>
 <div class="theme-admonition theme-admonition-usage admonition_o5H7 usage alert--usage"><div class="admonitionHeading_FzoX"><span class="admonitionIcon_rXq6"><span></span></span>Usage</div><div class="admonitionContent_Knsx"><p><strong><code>/choose [list] (how_many)</code></strong></p><ul>
 <li class=""><code>list</code>: A list of items separated by commas, semicolon or a space.</li>
@@ -73,7 +74,7 @@ Resets the ranking.</p><p>Options are reserved for administrators :</p><ul>
 <p>There are several help commands, depending on what you need:</p>
 <ul>
 <li class=""><code>/commands info</code>: Displays general bot info, including how to roll a die or create a scene.</li>
-<li class=""><code>/commands admin</code>: Displays administration commands, such as <a class="" href="/en/docs/config/logs">logs</a> or <a class="" href="/en/docs/config/threads#configure-the-results-channel">result_channel</a>.</li>
+<li class=""><code>/commands admin</code>: Reminds that configuration happens on the <a class="" href="/en/docs/config">dashboard</a> and lists the remaining administration commands.</li>
 <li class=""><code>/commands register</code>: Displays specific help for registering a server model and character files, and directs you to <a class="" href="/en/docs/sheet/model">documentation</a>.</li>
 <li class=""><code>/commands bug</code>: Displays a link to create a bug report.</li>
 <li class=""><code>/commands suggestion</code>: Displays a link to make a suggestion.</li>
